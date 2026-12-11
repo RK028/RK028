@@ -37,7 +37,7 @@ Python | FastAPI | Machine Learning | LLMs
 
 ### 🤝 Connect With Me
 
-- 💼 LinkedIn: [Add your LinkedIn URL](https://www.linkedin.com/)
+- 💼 LinkedIn: linkedin.com/in/raj-kumar-a029a2190
 - 🌐 Portfolio: Coming Soon
 - 📧 Email: Add your professional email
 
